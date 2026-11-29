@@ -1,53 +1,47 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "items": [
     {
       "tag": "New",
-      "text": "Dubai Finance and VARA sign MoU to advance Dubai Cashless Strategy and digital economy transition",
+      "text": "UAE law lets financial free zone fintechs settle dirham transactions via Central Bank licensed accounts",
       "ar_tag": "جديد",
-      "ar_text": "دبي فاينانس وVARA يوقّعان مذكرة تفاهم للنهوض باستراتيجية دبي للاقتصاد غير النقدي والتحول نحو الاقتصاد الرقمي"
+      "ar_text": "يتيح قانون الإمارات للشركات الناشئة في مجال التكنولوجيا المالية بالمناطق الحرة المالية تسوية المعاملات بالدرهم عبر حسابات مرخصة من البنك المركزي"
     },
     {
       "tag": "New",
-      "text": "VARA and Mastercard sign MoU to support Dubai virtual assets ecosystem and stablecoin development",
+      "text": "UAE financial free zone firms may conduct mainland business without a physical office under new federal law",
       "ar_tag": "جديد",
-      "ar_text": "VARA وMastercard يوقّعان مذكرة تفاهم لدعم منظومة الأصول الافتراضية في دبي وتطوير العملات المستقرة"
+      "ar_text": "يجوز للشركات العاملة في المناطق الحرة المالية بالإمارات ممارسة الأعمال في البر الرئيسي دون الحاجة إلى مكتب فعلي بموجب القانون الاتحادي الجديد"
     },
     {
       "tag": "New",
-      "text": "Visa adds Jaywan domestic card scheme support to its acceptance platform for online payments",
+      "text": "Dubai Finance and VARA sign MoU to advance digital economy and support cashless strategy",
       "ar_tag": "جديد",
-      "ar_text": "Visa تُضيف دعم مخطط البطاقات المحلية Jaywan إلى منصتها لقبول المدفوعات عبر الإنترنت"
+      "ar_text": "تُوقّع Dubai Finance وVARA مذكرة تفاهم لتعزيز الاقتصاد الرقمي ودعم استراتيجية التحول نحو مجتمع لا نقدي"
     },
     {
       "tag": "New",
-      "text": "Commercial Bank of Dubai completes cross-border wholesale Digital Dirham transfers with Bank of China",
+      "text": "VARA and Mastercard partner to explore regulatory sandboxes and stablecoin infrastructure in Dubai",
       "ar_tag": "جديد",
-      "ar_text": "بنك دبي التجاري يُتمّ تحويلات الدرهم الرقمي بالجملة عبر الحدود مع Bank of China"
-    },
-    {
-      "tag": "New",
-      "text": "Sokin secures DFSA licence and launches AED-denominated accounts in the UAE",
-      "ar_tag": "جديد",
-      "ar_text": "Sokin تحصل على ترخيص DFSA وتُطلق حسابات مقوّمة بالدرهم الإماراتي في الإمارات"
+      "ar_text": "تتشارك VARA وMastercard في استكشاف بيئات الاختبار التنظيمي وبنية تحتية للعملات المستقرة في دبي"
     },
     {
       "tag": "Regulatory",
-      "text": "SAMA grants 34th payment services licence to SPL ANT Saudi for e-wallet solutions",
+      "text": "UK Regulatory Initiatives Grid highlights interdependence of open banking, payments reform and agentic AI rules",
       "ar_tag": "تنظيمي",
-      "ar_text": "SAMA تمنح الترخيص رقم 34 لخدمات الدفع إلى SPL ANT Saudi لحلول المحافظ الإلكترونية"
+      "ar_text": "تُبرز Regulatory Initiatives Grid البريطانية الترابط بين الخدمات المصرفية المفتوحة وإصلاح المدفوعات وقواعد الذكاء الاصطناعي الوكيل"
     },
     {
       "tag": "Regulatory",
-      "text": "Bank of England sets out modular architecture plan for next-generation retail payments infrastructure",
+      "text": "PSR requires Visa and Mastercard to maintain pricing governance records and rationale from November",
       "ar_tag": "تنظيمي",
-      "ar_text": "Bank of England يُحدّد خطة هندسة معيارية لبنية تحتية للمدفوعات بالتجزئة من الجيل القادم"
+      "ar_text": "تُلزم PSR كلاً من Visa وMastercard بالاحتفاظ بسجلات حوكمة التسعير ومبرراتها اعتباراً من نوفمبر"
     },
     {
-      "tag": "Updated",
-      "text": "Bank of England confirms work underway on extended CHAPS settlement hours opening from 1.30am",
-      "ar_tag": "محدّث",
-      "ar_text": "Bank of England يؤكد المضيَّ في العمل على توسيع ساعات تسوية CHAPS لتبدأ من الساعة 1:30 صباحاً"
+      "tag": "New",
+      "text": "Bank of England launches industry co-creation phase for next generation UK retail payments infrastructure",
+      "ar_tag": "جديد",
+      "ar_text": "يُطلق Bank of England مرحلة الإبداع المشترك مع القطاع الصناعي لبناء البنية التحتية للجيل القادم من مدفوعات التجزئة في المملكة المتحدة"
     }
   ]
 }
