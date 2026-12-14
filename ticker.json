@@ -1,47 +1,35 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-14",
   "items": [
     {
-      "tag": "New",
-      "text": "UAE law lets financial free zone fintechs settle dirham transactions via Central Bank licensed accounts",
-      "ar_tag": "جديد",
-      "ar_text": "يتيح قانون الإمارات للشركات الناشئة في مجال التكنولوجيا المالية بالمناطق الحرة المالية تسوية المعاملات بالدرهم عبر حسابات مرخصة من البنك المركزي"
-    },
-    {
-      "tag": "New",
-      "text": "UAE financial free zone firms may conduct mainland business without a physical office under new federal law",
-      "ar_tag": "جديد",
-      "ar_text": "يجوز للشركات العاملة في المناطق الحرة المالية بالإمارات ممارسة الأعمال في البر الرئيسي دون الحاجة إلى مكتب فعلي بموجب القانون الاتحادي الجديد"
-    },
-    {
-      "tag": "New",
-      "text": "Dubai Finance and VARA sign MoU to advance digital economy and support cashless strategy",
-      "ar_tag": "جديد",
-      "ar_text": "تُوقّع Dubai Finance وVARA مذكرة تفاهم لتعزيز الاقتصاد الرقمي ودعم استراتيجية التحول نحو مجتمع لا نقدي"
-    },
-    {
-      "tag": "New",
-      "text": "VARA and Mastercard partner to explore regulatory sandboxes and stablecoin infrastructure in Dubai",
-      "ar_tag": "جديد",
-      "ar_text": "تتشارك VARA وMastercard في استكشاف بيئات الاختبار التنظيمي وبنية تحتية للعملات المستقرة في دبي"
+      "tag": "Regulatory",
+      "text": "Qatar Central Bank open banking regulation takes effect with mandatory central platform for all data sharing",
+      "ar_tag": "تنظيمي",
+      "ar_text": "تدخل لوائح البنك المركزي القطري للخدمات المصرفية المفتوحة حيز التنفيذ مع منصة مركزية إلزامية لجميع عمليات مشاركة البيانات"
     },
     {
       "tag": "Regulatory",
-      "text": "UK Regulatory Initiatives Grid highlights interdependence of open banking, payments reform and agentic AI rules",
+      "text": "Qatar firms with existing direct bank connections have until 2 March 2027 to apply for licences under new open banking rules",
       "ar_tag": "تنظيمي",
-      "ar_text": "تُبرز Regulatory Initiatives Grid البريطانية الترابط بين الخدمات المصرفية المفتوحة وإصلاح المدفوعات وقواعد الذكاء الاصطناعي الوكيل"
-    },
-    {
-      "tag": "Regulatory",
-      "text": "PSR requires Visa and Mastercard to maintain pricing governance records and rationale from November",
-      "ar_tag": "تنظيمي",
-      "ar_text": "تُلزم PSR كلاً من Visa وMastercard بالاحتفاظ بسجلات حوكمة التسعير ومبرراتها اعتباراً من نوفمبر"
+      "ar_text": "يمتلك الشركات القطرية التي لديها اتصالات مصرفية مباشرة قائمة مهلة حتى 2 مارس 2027 للتقدم بطلبات الحصول على تراخيص بموجب قواعد الخدمات المصرفية المفتوحة الجديدة"
     },
     {
       "tag": "New",
-      "text": "Bank of England launches industry co-creation phase for next generation UK retail payments infrastructure",
+      "text": "UAE first registered dollar stablecoin USDU wins Stablecoin Innovation of the Year at MENA Fintech Awards",
       "ar_tag": "جديد",
-      "ar_text": "يُطلق Bank of England مرحلة الإبداع المشترك مع القطاع الصناعي لبناء البنية التحتية للجيل القادم من مدفوعات التجزئة في المملكة المتحدة"
+      "ar_text": "تفوز العملة المستقرة USDU المرتبطة بالدولار والمسجلة لأول مرة في الإمارات العربية المتحدة بجائزة أفضل ابتكار في مجال العملات المستقرة في حفل MENA Fintech Awards"
+    },
+    {
+      "tag": "Regulatory",
+      "text": "ADGM regulator FSRA outlines digital asset reforms covering staking, AML and DeFi at Fintech Abu Dhabi",
+      "ar_tag": "تنظيمي",
+      "ar_text": "تستعرض جهة الرقابة FSRA في ADGM إصلاحات الأصول الرقمية التي تشمل التخزين والتحقق وAML وDeFi في فعالية Fintech Abu Dhabi"
+    },
+    {
+      "tag": "New",
+      "text": "Saudi Azm agrees to acquire SAMA-licensed payments firm Azm Fintech for SAR 398.1 million in an all-share deal",
+      "ar_tag": "جديد",
+      "ar_text": "توافق شركة Azm السعودية على الاستحواذ على شركة Azm Fintech المرخصة من SAMA لمدفوعات بصفقة تبادل أسهم بالكامل بقيمة 398.1 مليون SAR"
     }
   ]
 }
